@@ -17,6 +17,12 @@ sudo pacman -S sdl2 sdl2_image sdl2_ttf freeimage
 gem install gosu chingu
 ```
 
+or 
+
+```
+bundle install
+```
+
 The commands below will install all the dependencies. Now, run.
 
 ```
